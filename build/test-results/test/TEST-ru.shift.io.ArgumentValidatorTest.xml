@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.shift.io.ArgumentValidatorTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2025-10-16T15:25:44.161Z" hostname="nikita" time="0.017">
+  <properties/>
+  <testcase name="unvalidated_is_null()" classname="ru.shift.io.ArgumentValidatorTest" time="0.003"/>
+  <testcase name="output_type_null_causes_npe()" classname="ru.shift.io.ArgumentValidatorTest" time="0.002"/>
+  <testcase name="output_is_directory()" classname="ru.shift.io.ArgumentValidatorTest" time="0.003"/>
+  <testcase name="console_ok()" classname="ru.shift.io.ArgumentValidatorTest" time="0.001"/>
+  <testcase name="file_ok_creates_parent_dirs()" classname="ru.shift.io.ArgumentValidatorTest" time="0.002"/>
+  <testcase name="input_not_exists()" classname="ru.shift.io.ArgumentValidatorTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

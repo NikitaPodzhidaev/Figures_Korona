@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.shift.io.InputFileReaderTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2025-10-16T15:25:44.190Z" hostname="nikita" time="0.016">
+  <properties/>
+  <testcase name="readFileInfo_circle_ok()" classname="ru.shift.io.InputFileReaderTest" time="0.004"/>
+  <testcase name="readFileInfo_triangle_ok_spaces()" classname="ru.shift.io.InputFileReaderTest" time="0.002"/>
+  <testcase name="readFileInfo_params_not_numbers()" classname="ru.shift.io.InputFileReaderTest" time="0.002"/>
+  <testcase name="readFileInfo_params_empty_line()" classname="ru.shift.io.InputFileReaderTest" time="0.002"/>
+  <testcase name="readFileInfo_file_not_exist()" classname="ru.shift.io.InputFileReaderTest" time="0.001"/>
+  <testcase name="readFileInfo_wrong_lines_count_one_line()" classname="ru.shift.io.InputFileReaderTest" time="0.001"/>
+  <testcase name="readFileInfo_wrong_lines_count_three_lines()" classname="ru.shift.io.InputFileReaderTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

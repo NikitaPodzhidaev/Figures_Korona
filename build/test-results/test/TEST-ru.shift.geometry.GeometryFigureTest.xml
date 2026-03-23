@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.shift.geometry.GeometryFigureTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-10-16T15:25:44.131Z" hostname="nikita" time="0.004">
+  <properties/>
+  <testcase name="ctor_zero_params_throws()" classname="ru.shift.geometry.GeometryFigureTest" time="0.002"/>
+  <testcase name="getters_return_raw_values()" classname="ru.shift.geometry.GeometryFigureTest" time="0.001"/>
+  <testcase name="round_truncates_two_decimals()" classname="ru.shift.geometry.GeometryFigureTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
